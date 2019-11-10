@@ -1,10 +1,10 @@
-**PRA1_JdM wiki**
+# **PRA1_JdM wiki**
 
-**Componentes del grupo**
+## **Componentes del grupo**
 El trabajo ha sido realizado de forma individual por Jordi de Mas.
 
 
-**Ficheros contenidos en el proyecto GitHub**
+## **Ficheros contenidos en el proyecto GitHub**
 
 **"Jordi_de_Mas_Practica_1.pdf"**: Fichero que contiene las respuestas a las preguntas de la Práctica 1.
 **"PRA1_JdM.csv"**: Fichero resultante del web scraping.
