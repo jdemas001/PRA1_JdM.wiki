@@ -4,7 +4,6 @@
 El trabajo ha sido realizado de forma individual por Jordi de Mas.
 
 
-
 ## **Ficheros contenidos en el proyecto GitHub**
 
 **"Jordi_de_Mas_Practica_1.pdf"**: Fichero que contiene las respuestas a las preguntas de la Práctica 1.
